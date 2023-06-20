@@ -17,7 +17,7 @@ Bent rate is represented by the gray lines on the speed diagram. By default this
 
 ## Creating Key frames
 
-Creating key frames on the speed graph allows you to change the speed manually. Keyframes cannot cause the speed to go over the minimum or maximum speed. By default, the speed will linearly interpolate between key frames. You can find the commands for interacting with keyframes [here](keybindings).
+Creating key frames on the speed graph allows you to change the speed manually. Keyframes cannot cause the speed to go over the minimum or maximum speed. By default, the speed will linearly interpolate between key frames. You can find the commands for interacting with keyframes [here](Keybindings).
 
 ## Toggling Keyframes
 

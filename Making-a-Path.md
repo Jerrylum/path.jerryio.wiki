@@ -17,9 +17,11 @@ If no path exists, one will be created for you. You can view all the paths on th
 You can click on a segment to toggle its mode. The default mode is a Bezier curve, but it can be changed to a straight line.
 
 Bezier curve:
+
 [[/assets/bezier-curve.png]]
 
 Straight line:
+
 [[/assets/straight-line.png]]
 
 ## Multiple Paths

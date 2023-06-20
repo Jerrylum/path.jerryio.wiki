@@ -1,4 +1,3 @@
-
 ## Paths
 
 | Shortcut              | Description                         |
@@ -27,14 +26,16 @@
 
 ## Save and Load Path Files
 
-| Shortcut | Description    |
-| -------- | -------------- |
-| Ctrl + s | save path file |
-| Ctrl + o | load path file | 
+| Shortcut         | Description        |
+| ---------------- | ------------------ |
+| Ctrl + s         | save path file     |
+| Ctrl + shift + s | save path file as  |
+| Ctrl + d         | download path file |
+| Ctrl + o         | load path file     |
 
 ## Undo/Redo
 
 | Shortcut | Description |
 | -------- | ----------- |
 | Ctrl + z | Undo        |
-| Ctrl + y | Redo        | 
+| Ctrl + y | Redo        |

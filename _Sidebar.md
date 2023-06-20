@@ -1,15 +1,15 @@
 ## User Guide
 
-[Making a Path](making-a-path)
+[Making a Path](Making-a-Path)
 
-[Controlling Speed](controlling-speed)
+[Controlling Speed](Controlling-Speed)
 
-[Exporting and Uploading](exporting-and-uploading)
+[Exporting and Uploading](Downloading-and-Uploading)
 
-[Library Integration: LemLib](lemlib)
+[Library Integration: LemLib](LemLib)
 
-[Keybindings Cheat Sheet](keybindings)
+[Keybindings Cheat Sheet](Keybindings)
 
 ## Developer Guide
 
-[Implementing a Custom Format](custom-formats)
+[Implementing a Custom Format](Custom-Formats)
