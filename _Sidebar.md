@@ -1,3 +1,5 @@
+[Home](Home)
+
 ## User Guide
 
 [Making a Path](Making-a-Path)
