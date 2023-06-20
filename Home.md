@@ -1,4 +1,4 @@
-TODO: Image of the path.jerryio
+<!--TODO: Image of the path.jerryio-->
 
 PATH.JERRYIO is a Progressive Web Apps (PWA) that can be used without installation or installed and use without an internet connection.
 

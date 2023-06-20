@@ -1,10 +1,14 @@
+# Making a Path
+
 ## Anatomy of a Path
+
+Each path contains these parts:
 
 <!--TODO: image of that one SVG from the readme-->
 
 ## Making a Path
 
-Making a path can be done by making control points on the field. You can find the keybinds for creating those [here](./Keybindings%20Cheat%20Sheet.md).
+Making a path can be done by making control points on the field. You can find the keybinds for creating those [here](keybindingss).
 
 If no path exists, one will be created for you. You can view all the paths on the side panel.
 
@@ -24,4 +28,4 @@ You can also create multiple paths, which can each be downloaded seperatly. You 
 
 <!--TODO: image of the path panel with multiple paths.-->
 
-Creating a new path will automatically generate two control points for you
+Creating a new path will automatically generate two control points for you.
