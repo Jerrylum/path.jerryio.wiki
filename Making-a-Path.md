@@ -1,5 +1,3 @@
-# Making a Path
-
 ## Anatomy of a Path
 
 Each path contains these parts:
