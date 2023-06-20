@@ -4,7 +4,7 @@ Path.jerryio can create path files that can be followed by LemLib's pure pursuit
 
 ## Downloading
 
-Once your path is created, you'll need to [download](Downloading-and-Uploading) it. Make sure that the format is set the LemLib.
+Once your path is created, you'll need to [download](Downloading-and-Uploading) it. Make sure that the format is set to LemLib.
 
 [[/assets/lemlib-format.png]]
 
