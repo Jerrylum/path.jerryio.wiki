@@ -2,7 +2,7 @@
 
 Each path contains these parts:
 
-<img src="assets/anatomy-of-a-path.png" width="200">
+<img src="assets/anatomy-of-a-path.png" width="400">
 
 ## Making a Path
 
