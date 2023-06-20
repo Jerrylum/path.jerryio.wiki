@@ -1,13 +1,15 @@
 ## User Guide
 
-[Making a Path](user-guide/making-a-path)
+[Test](test)
 
-[Controlling Speed](user-guide/controlling-speed)
+<!--[Making a Path](user-guide/making-a-path)-->
 
-[Exporting and Uploading](user-guide/exporting-and-uploading)
+<!--[Controlling Speed](user-guide/controlling-speed)-->
 
-[Library Integration: LemLib](user-guide/lemlib)
+<!--[Exporting and Uploading](user-guide/exporting-and-uploading)-->
+
+<!--[Library Integration: LemLib](user-guide/lemlib)-->
 
 ## Developer Guide
 
-[Implementing a Custom Format](./developer-guide/custom-formats)
+<!--[Implementing a Custom Format](./developer-guide/custom-formats)-->
