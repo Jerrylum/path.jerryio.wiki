@@ -10,7 +10,7 @@ By default, the only speed control there is minimum and maximum speed. This will
 
 ## Bent Rate
 
-Bent rate is represented by the gray lines on the speed diagram. By default this does not effect the output speed. Bent rate changes based on the curvature of the path, making the robot slower during sharper curves. In order to get the robot's speed to change based on the bent rate, you will need to create a keyframe.
+Bent rate is represented by the gray lines on the speed graph. By default this does not effect the output speed. Bent rate changes based on the curvature of the path, making the robot slower during sharper curves. In order to get the robot's speed to change based on the bent rate, you will need to create a keyframe.
 
 [[/assets/speed-control-bent-rate.png]]
 
