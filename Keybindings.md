@@ -7,6 +7,7 @@
 | Left click on seqment | Toggle mode                         |
 | Shift + left click    | Select multiple                     |
 | Shift + drag          | Snap to point, drag multiple points |
+| R                     | Toggle robot view                   |
 
 ## Speed Graph
 
@@ -20,21 +21,22 @@
 
 | Shortcut         | Description        |
 | ---------------- | ------------------ |
-| Ctrl + p         | New file           |
-| Ctrl + s         | Save path file     |
-| Ctrl + shift + s | Save path file as  |
-| Ctrl + d         | Download path file |
-| Ctrl + o         | Load path file     |
+| Ctrl + P         | New file           |
+| Ctrl + S         | Save path file     |
+| Ctrl + shift + S | Save path file as  |
+| Ctrl + D         | Download path file |
+| Ctrl + O         | Load path file     |
 | Ctrl + ,         | Edit preferences   |
 
 ## Edit
 
 | Shortcut         | Description    |
 | ---------------- | -------------- |
-| Ctrl + z         | Undo           |
-| Ctrl + y         | Redo           |
-| Ctrl + a         | Select all     |
-| Ctrl + Shift + a | Select inverse |
+| Ctrl + Z         | Undo           |
+| Ctrl + Shift + Z | Redo           |
+| Ctrl + Y         | Redo           |
+| Ctrl + A         | Select all     |
+| Ctrl + Shift + A | Select inverse |
 | Esc              | Select none    |
 
 ## View
@@ -42,6 +44,9 @@
 | Shortcut                 | Description        |
 | ------------------------ | ------------------ |
 | Ctrl + scroll            | Zoom in/out        |
+| Ctrl + Add               | Zoom in            |
+| Ctrl + Minus             | Zoom out           |
+| Ctrl + 0                 | Zoom to fit        |
 | Drag middle mouse button | Pan                |
-| Ctrl + b                 | Toggle speed graph |
-| Ctrl + j                 | Toggle path panel  |
+| Ctrl + B                 | Toggle speed graph |
+| Ctrl + J                 | Toggle path panel  |
