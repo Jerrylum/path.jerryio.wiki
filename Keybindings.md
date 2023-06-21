@@ -7,9 +7,8 @@
 | Left click on seqment | Toggle mode                         |
 | Shift + left click    | Select multiple                     |
 | Shift + drag          | Snap to point, drag multiple points |
-|                       |                                     |
 
-## Speed Canvas
+## Speed Graph
 
 | Shortcut                   | Description          |
 | -------------------------- | -------------------- |
@@ -17,25 +16,32 @@
 | Right click on keyframe    | Delete keyframe      |
 | Left click on keyframe     | Toggle keyframe mode |
 
-## View
-
-| Shortcut                 | Description |
-| ------------------------ | ----------- |
-| Ctrl + scroll            | zoom in/out |
-| Drag middle mouse button | pan         |
-
-## Save and Load Path Files
+## File
 
 | Shortcut         | Description        |
 | ---------------- | ------------------ |
-| Ctrl + s         | save path file     |
-| Ctrl + shift + s | save path file as  |
-| Ctrl + d         | download path file |
-| Ctrl + o         | load path file     |
+| Ctrl + p         | New file           |
+| Ctrl + s         | Save path file     |
+| Ctrl + shift + s | Save path file as  |
+| Ctrl + d         | Download path file |
+| Ctrl + o         | Load path file     |
+| Ctrl + ,         | Edit preferences   |
 
-## Undo/Redo
+## Edit
 
-| Shortcut | Description |
-| -------- | ----------- |
-| Ctrl + z | Undo        |
-| Ctrl + y | Redo        |
+| Shortcut         | Description    |
+| ---------------- | -------------- |
+| Ctrl + z         | Undo           |
+| Ctrl + y         | Redo           |
+| Ctrl + a         | Select all     |
+| Ctrl + Shift + a | Select inverse |
+| Esc              | Select none    |
+
+## View
+
+| Shortcut                 | Description        |
+| ------------------------ | ------------------ |
+| Ctrl + scroll            | Zoom in/out        |
+| Drag middle mouse button | Pan                |
+| Ctrl + b                 | Toggle speed graph |
+| Ctrl + j                 | Toggle path panel  |
