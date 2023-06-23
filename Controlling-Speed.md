@@ -1,6 +1,6 @@
 # Controlling Speed
 
-Path.jerryio provides a speed graph to show the output speed of the selected path, located underneath the field. Each point on the graph corresponds with a point on the field.
+PATH.JERRYIO provides a speed graph to show the output speed of the selected path, located underneath the field. Each point on the graph corresponds with a point on the field.
 
 [[/assets/speed-control.png]]
 
