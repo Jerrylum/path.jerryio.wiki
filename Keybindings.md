@@ -19,14 +19,15 @@
 
 ## File
 
-| Shortcut         | Description        |
-| ---------------- | ------------------ |
-| Ctrl + P         | New file           |
-| Ctrl + S         | Save path file     |
-| Ctrl + shift + S | Save path file as  |
-| Ctrl + D         | Download path file |
-| Ctrl + O         | Load path file     |
-| Ctrl + ,         | Edit preferences   |
+| Shortcut         | Description                  |
+| ---------------- | ---------------------------- |
+| Ctrl + P         | New file                     |
+| Ctrl + S         | Save path file               |
+| Ctrl + shift + S | Save path file as            |
+| Ctrl + D         | Download path file           |
+| Ctrl + Shift + D | Download path file with name |
+| Ctrl + O         | Load path file               |
+| Ctrl + ,         | Edit preferences             |
 
 ## Edit
 
