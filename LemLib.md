@@ -28,7 +28,7 @@ To get started, you need to [create a path](Making-a-Path). Make sure to adjust 
 
 ## Downloading
 
-Once your path is created, you'll need to [download](Downloading-and-Uploading) it. Make sure that the format is set to LemLib, otherwise LemLib will not be able to read your path files.
+Once your path is created, you'll need to [download](Downloading-and-Uploading) it. Make sure that the format is set to LemLib, otherwise LemLib will not be able to read your path files. Also make sure that the correct path is selected because LemLib cannot read multiple paths from a single file. 
 
 [[/assets/lemlib-format.png]]
 

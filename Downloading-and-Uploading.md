@@ -1,15 +1,33 @@
+Once you are finished creating your path, you may want to save it to your computer for later use. 
+
+
 ## Download
 
-Once you are finished with your path, you can download it. If you're planning on following the path with your robot, make sure that the format is set to the library that you're using. You can download from the file from the file menu or with the [shortcut](Keybindings). You can only download one path at a time, so make sure the correct one is selected. Note that this will not allow you to choose the name if the path file.
+When PATH.JERRYIO was in early development, this was the only way to download path files. This will download the path file using the name "path.jerryio.txt". You can get to this option under File -> Download in the toolbar, or with the [keybinding](Keybindings#L27).
 
-Alternatively, download as can be used to provide a filename, but you still cannot choose the file path.
+## Download As
 
-## Saving
+This option works similarly to download, but it lets you choose the file name. You can get to this option under File -> Download As in the toolbar, or with the [keybinding](Keybindings#L28).
 
-You can choose the file name with the "Save As" feature, either by using the option within the file menu, or by using the [shortcut](Keybindings). Once a file name is chosen, the file can be updated by using "Save".
+## Save As
 
-> :warning: This feature is not supported on Firefox.
+Using save as will bring up a file explorer that lets you choose not just file file name, but also the location that you want the file to be saved to. You can get to the option under File -> Save As, or with the [keybinding](Keybindings#L26).
+
+
+> :warning: This feature will default to "Download As" on Firefox due to a limitation in Firefox's API.
+
+## Save
+
+Once a file is saved using Save As, you can automatically write your current path to that file with Save. You can get to this option under File -> Save or with the [keybinding](Keybindings#25)
+
+
+> :warning: This feature will default to "Download" on Firefox due to a limitation in Firefox's API.
 
 ## Uploading
 
 You can upload existing path files to the editor with the "Open" option in the file menu, or with the [shortcut](Keybindings).
+
+## Multiple Paths
+
+Not all path formats support being able to follow multiple paths from one file. If this is the case, the exported path file will only have one active path, which is decided by the currently selected path. Other paths that are not selected will be stored as metadata in the path file. They cannot be followed by a library, but they will show up again if you upload the path.
+
