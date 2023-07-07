@@ -8,6 +8,8 @@
 
 [Exporting and Uploading](Downloading-and-Uploading)
 
+[Recieving Updates](Recieving-Updates)
+
 [Library Integration: LemLib](LemLib)
 
 [Keybindings Cheat Sheet](Keybindings)
