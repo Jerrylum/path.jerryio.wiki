@@ -2,7 +2,7 @@ PATH.JERRYIO supports offline use, which means that it cannot receive updates li
 
 When there is a new update available you will be notified in the app.
 
-<img src="assets/new-version.png" width="400">
+<img src="assets/new-version-available.png" width="400">
 
 In order to receive updates you will need to fully close the tab (just reloading doesn't work), making sure that you don't have unsaved changed first. 
 
@@ -18,4 +18,4 @@ If you have multiple tabs open, you will be required to close all of them before
 
 You can use the "Check for updates" button in the "Help" toolbar.
 
-<img src="assets/ckeck-for-update.png" width="400">
+<img src="assets/check-for-update.png" width="400">
