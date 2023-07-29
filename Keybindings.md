@@ -36,6 +36,7 @@
 | Ctrl + X         | Cut            |
 | Ctrl + C         | Copy           |
 | Ctrl + V         | Paste          |
+| Del              | Delete         |
 | Ctrl + Z         | Undo           |
 | Ctrl + Shift + Z | Redo           |
 | Ctrl + Y         | Redo           |
