@@ -1,13 +1,13 @@
 ## Paths
 
-| Shortcut              | Description                         |
-| --------------------- | ----------------------------------- |
-| Left click on field   | Create control point                |
-| Right click on point  | Delete control point                |
-| Left click on seqment | Toggle mode                         |
-| Shift + left click    | Select multiple                     |
-| Shift + drag          | Snap to point, drag multiple points |
-| R                     | Toggle robot view                   |
+| Shortcut              | Description           |
+| --------------------- | --------------------- |
+| Left click on field   | Create control point  |
+| Right click on point  | Delete control point  |
+| Left click on segment | Toggle mode           |
+| Shift + left click    | Select multiple       |
+| Drag                  | Snap to point         |
+| R                     | Toggle robot view     |
 
 ## Speed Graph
 
@@ -33,6 +33,9 @@
 
 | Shortcut         | Description    |
 | ---------------- | -------------- |
+| Ctrl + X         | Cut            |
+| Ctrl + C         | Copy           |
+| Ctrl + V         | Paste          |
 | Ctrl + Z         | Undo           |
 | Ctrl + Shift + Z | Redo           |
 | Ctrl + Y         | Redo           |
@@ -44,7 +47,7 @@
 
 | Shortcut                 | Description        |
 | ------------------------ | ------------------ |
-| Ctrl + scroll            | Zoom in/out        |
+| Ctrl + Scroll            | Zoom in/out        |
 | Ctrl + Add               | Zoom in            |
 | Ctrl + Minus             | Zoom out           |
 | Ctrl + 0                 | Zoom to fit        |
