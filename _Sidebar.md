@@ -6,7 +6,7 @@
 
 [Controlling Speed](Controlling-Speed)
 
-[Exporting and Uploading](Downloading-and-Uploading)
+[Downloading and Opening Path File](Downloading-and-Opening-Path-File)
 
 [Recieving Updates](Recieving-Updates)
 
