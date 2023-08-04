@@ -6,11 +6,9 @@
 
 [Controlling Speed](Controlling-Speed)
 
-[Downloading and Opening Path File](Downloading-and-Opening-Path-File)
-
 [Input Boxes](Input-Boxes)
 
-[Exporting and Uploading](Downloading-and-Uploading)
+[Downloading and Opening Path File](Downloading-and-Opening-Path-File)
 
 [Receiving Updates](Recieving-Updates)
 
