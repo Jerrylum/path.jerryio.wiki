@@ -8,7 +8,11 @@
 
 [Downloading and Opening Path File](Downloading-and-Opening-Path-File)
 
-[Recieving Updates](Recieving-Updates)
+[Input Boxes](Input-Boxes)
+
+[Exporting and Uploading](Downloading-and-Uploading)
+
+[Receiving Updates](Recieving-Updates)
 
 [Library Integration: LemLib](LemLib)
 
