@@ -12,7 +12,7 @@
 
 [Receiving Updates](Recieving-Updates)
 
-[Custom Field Images](Custom-Field-Imagesd)
+[Custom Field Images](Custom-Field-Images)
 
 [Library Integration: LemLib](LemLib)
 
