@@ -33,12 +33,14 @@ The general config accordion contains all the general configurations for the edi
 
 ![General Config Accordion](img/user-interface-general-config-accordion.png)
 
-- **Format** - The format of the path. The format can be changed at any time, and the editor can automatically convert the path to the new format.
+- **Format** - The format of the path file. The format can be changed at any time, and the editor can automatically convert the path file to the new format.
 - **Unit of Length** - The unit of length used in the editor. All the input fields in the editor are based on this unit. The unit used in the output path file is not related to this setting.
 - **Point Density** - The spacing between two waypoints on the path. The point density is based on the unit of length setting. For example, if the unit of length is set to centimeter, then a value of 2 means 2 centimeters.
 - **Robot Size** - The size of the robot visualized in the editor. The size is based on the unit of length setting.
 - **Robot Visible** - Whether the robot is visible in the editor. After setting this to true, the robot will be visible in the editor when hovering the mouse over the selected path, which allows you to see the robot's position and orientation along the path.
-- **Holonomic Drive** - Whether the robot is holonomic. If the robot is holonomic, it can move in any direction without changing its orientation. If the robot is not holonomic, it can only move in the direction it is facing. This is used for robot visualization in the editor only.
+- **Holonomic Drive** - Whether the robot is holonomic. If the robot is holonomic, it can move in any direction without changing its orientation. If the robot is not holonomic, it can only move in the direction it is facing. This is used for robot visualization in the editor only. When this is set to true, the heading of the robot will be referenced to the heading attribute of the end controls in the current segment.
+
+https://github.com/Jerrylum/path.jerryio/assets/12783829/afd3857f-fcf2-4bcd-87ec-d71026199dfb
 - **Field Layer** - The field image used in the editor. It can be customized by uploading a new image. See more details in the [Asset Manager](#asset-manager) section.
 
 ## Asset Manager
