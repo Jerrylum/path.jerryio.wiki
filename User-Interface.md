@@ -57,7 +57,7 @@ All input fields in the control accordion are [computable input fields](#computa
 
 ## Computable Input Field
 
-A computable input field is an input field that supports basic math operations and units. They are commonly used in the editor for inputting the point density, robot size, coordinates, and more.
+A computable input field is an input field that supports basic math operations and units. It is commonly used in the editor for inputting the point density, robot size, coordinates, and more.
 
 It is very important to understand how the computable input field works: After you press enter, the input field will try to parse the input as a math expression. If the input is a valid math expression, the input field will evaluate the expression and display the result. Otherwise, the input field will display the input as it is.
 
