@@ -2,6 +2,8 @@
 
 ## User Guide
 
+[User Interface](User-Interface)
+
 [Making a Path](Making-a-Path)
 
 [Controlling Speed](Controlling-Speed)
