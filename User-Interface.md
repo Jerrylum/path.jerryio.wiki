@@ -54,6 +54,9 @@ In addition, when an end control point is selected, the heading of the end contr
 
 All input fields in the control accordion are [computable input fields](#computable-input-field). The units are based on the unit of length setting.
 
+## Path Config Accordion
+
+![Control Accordion](img/user-interface-path-config-accordion.png)
 
 ## Computable Input Field
 
