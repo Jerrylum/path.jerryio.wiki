@@ -2,6 +2,8 @@
 
 ## User Guide
 
+[Concepts](Concepts)
+
 [User Interface](User-Interface)
 
 [Making a Path](Making-a-Path)
