@@ -39,7 +39,7 @@ TODO
 
 **Bent rate** is 2-dimensional curvature measured in rad/mm. Curvature represents how bent the curve is at any given point. If the curve is a straight line, curvature is 0 and bent rate is 0. The larger the curvature, the more tightly bent the curve is. Bent rate is an absolute value. It starts from 0 and goes to ∞.
 
-Bent rate is used to limit the target speed of the robot when the robot is making a turn. If the robot is going straight, it should be able to go at full speed. However, if the robot is making a turn, it has to slow down to make the turn. The tighter the turn, the slower the robot has to go. Bent rate is used to calculate the target speed of the robot when the robot is making a turn.
+If the robot is going straight, it should be able to go at full speed. However, if the robot is making a turn, it has to slow down to make the turn. The tighter the turn, the slower the robot has to go. Bent rate is used to limit the target speed of the robot when the robot is making a turn.
 
 **Bent Rate Applicable Range** is the window for which bent rate is used to limit the target speed. If the bent rate is outside of the Bent Rate Applicable Range, the target speed will be set to the maximum speed.
 
