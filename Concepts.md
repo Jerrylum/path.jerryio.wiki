@@ -16,7 +16,7 @@ In the above example, there is a path with 2 segments. The first segment is a cu
 - **Segment** - A segment is a bézier curve. It is defined by its control points. In PATH.JERRYIO, a segment can be a cubic bézier curve with 4 control points, or a simple bézier curve with 2 control points.
 - **Control Point** - A control point is a point that defines a segment. It is a purple circle in the editor. A control point can be a shared endpoint of multiple segments (a.k.a End Control Point) or a non-shared point in a cubic bézier curve.
 - **End Control Point** - An end control point is a control point that is a shared endpoint of multiple segments. It is a big purple circle in the editor. An end control point has a heading attribute to indicate the target heading of the robot when the robot is at that point.
-- **Point/Waypoint** - After the path is generated, the path will be sampled into points. A point is a point on the path. It is a green circle in the editor. A point is defined by its position, heading, and speed. The position and heading are calculated from the bézier spline. The speed is calculated from the bent rate. The point density determines the spacing between two points on the path. The point density is based on the unit of length setting. For example, if the unit of length is set to centimeter, then a value of 2 means 2 centimeters. TODO
+- **Point/Waypoint** - After the path is generated, the path will be sampled into points and uniformly distributed along the path based on the point density setting. A point has the x and y coordinates, speed and optional properties, like heading.
 
 If you want to know more about bézier curve and spline, please check out these videos by Freya Holmér:
 [The Beauty of Bézier Curves](https://youtu.be/aVwxzDHniEw) and [The Continuity of Splines](https://youtu.be/jvPPXbo87ds)
@@ -27,7 +27,7 @@ PATH.JERRYIO is using the same coordinate system as the VEX V5 GPS (Game Positio
 
 ![Field and Coordinate System](img/field-and-coordinate-concept.png)
 
-A VRC field is 12 feet by 12 feet and each tile is 2 feet by 2 feet. On the other hand, A VIQC field does not have a fixed size. Recently, the VIQC field is 8 feet by 6 feet and each tile is 1 foot by 1 foot. The origin for both fields is the center of the field.
+A VRC field is 12 feet by 12 feet and each tile is 2 feet by 2 feet. On the other hand, A VIQC field is 8 feet by 6 feet and each tile is 1 foot by 1 foot. The origin for both fields is the center of the field.
 
 ## Format
 
@@ -41,6 +41,6 @@ TODO
 
 Bent rate is used to limit the target speed of the robot when the robot is making a turn. If the robot is going straight, it should be able to go at full speed. However, if the robot is making a turn, it has to slow down to make the turn. The tighter the turn, the slower the robot has to go. Bent rate is used to calculate the target speed of the robot when the robot is making a turn.
 
-**Bent Rate Applicable Range** is the range of bent rate values for which bent rate is used to limit the target speed. It is the window for which ben rate is used to limit the target speed. If the bent rate is outside of the Bent Rate Applicable Range, the target speed will be set to the maximum speed.
+**Bent Rate Applicable Range** is the window for which bent rate is used to limit the target speed. If the bent rate is outside of the Bent Rate Applicable Range, the target speed will be set to the maximum speed.
 
 TODO
