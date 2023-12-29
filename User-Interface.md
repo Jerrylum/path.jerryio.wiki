@@ -29,7 +29,7 @@ Although the mobile layout is designed for mobile devices, all the layouts suppo
 
 ## General Config Accordion
 
-The general config accordion contains all the general configurations for the editor, including all the default settings and custom settings from the format you are using:
+The general config accordion contains all the general configurations for the editor, including all the default settings and additional settings from the format you are using:
 
 ![General Config Accordion](img/user-interface-general-config-accordion.png)
 
@@ -56,7 +56,7 @@ All input fields in the control accordion are [computable input fields](#computa
 
 ## Path Config Accordion
 
-The path config accordion contains all the path configurations, including the minimum and maximum speed, the bent rate applicable range, and custom settings from the format you are using.
+The path config accordion contains all the path configurations, including the minimum and maximum speed, the bent rate applicable range, and additional settings from the format you are using.
 
 ![Control Accordion](img/user-interface-path-config-accordion.png)
 
