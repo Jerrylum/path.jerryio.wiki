@@ -29,7 +29,7 @@ Although the mobile layout is designed for mobile devices, all the layouts suppo
 
 ## General Config Accordion
 
-The general config accordion contains all the general configurations for the editor, including all the default settings and additional settings from the format you are using:
+The General Config Accordion contains all the general configurations for the editor, including all the default settings and additional settings from the format you are using:
 
 ![General Config Accordion](img/user-interface-general-config-accordion.png)
 
@@ -46,7 +46,7 @@ https://github.com/Jerrylum/path.jerryio/assets/12783829/afd3857f-fcf2-4bcd-87ec
 
 ## Control Accordion
 
-The control accordion allows you to inspect and enter the x and y coordinates of the control points. It is only available when exactly one control point is selected. When multiple control points are selected, the input fields are disabled.
+The Control Accordion allows you to inspect and enter the x and y coordinates of the control points. It is only available when exactly one control point is selected. When multiple control points are selected, the input fields are disabled.
 
 ![Control Accordion](img/user-interface-control-accordion.png)
 
@@ -56,9 +56,9 @@ All input fields in the control accordion are [computable input fields](#computa
 
 ## Path Config Accordion
 
-The path config accordion contains all the path configurations, including the minimum and maximum speed, the bent rate applicable range, and additional settings from the format you are using.
+The Path Config Accordion contains all the path configurations, including the minimum and maximum speed, the bent rate applicable range, and additional settings from the format you are using. To learn more about the speed and bent rate, please check out the [Concepts > Bent Rate and Speed Calculation](./Concepts.md#bent-rate-and-speed-calculation) section.
 
-![Control Accordion](img/user-interface-path-config-accordion.png)
+![Path Config Accordion](img/user-interface-path-config-accordion.png)
 
 ## Computable Input Field
 

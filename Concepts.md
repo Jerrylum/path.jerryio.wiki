@@ -54,6 +54,8 @@ If the robot is going straight, it should be able to go at full speed. However, 
 
 **Bent Rate Applicable Range** is the window for which bent rate is used to limit the target speed. The starting and ending values are displayed on the right side of the speed graph.
 
+> The bent rate applicable range is configurable in the Path Config Accordion by default. However, it can be calculated automatically by the format. In that case, the slider for the bent rate applicable range is hidden. Please check the documentation for the format you are using.
+
 ![speed-calculation-concept](img/speed-calculation-concept.png)
 
 **Speed Calculation**
