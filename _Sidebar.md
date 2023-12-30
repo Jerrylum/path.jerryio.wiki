@@ -8,8 +8,6 @@
 
 [Making a Path](Making-a-Path)
 
-[Controlling Speed](Controlling-Speed)
-
 [Downloading and Opening Path File](Downloading-and-Opening-Path-File)
 
 [Receiving Updates](Recieving-Updates)
