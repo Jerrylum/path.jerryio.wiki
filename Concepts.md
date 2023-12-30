@@ -31,15 +31,22 @@ A VRC field is 12 feet by 12 feet and each tile is 2 feet by 2 feet. On the othe
 
 ## Format
 
-TODO
+PATH.JERRYIO is a flexible multi-purpose path editor/planner. It can be used to generate path files in any format, not just a path file generator for a specific library.
 
-PATH.JERRYIO can be described as a program which takes a list of paths as input and outputs a path file in a specific format. The format is designed to be extensible, so that it can support different formats.
+In other words, it is a program that takes a list of paths as input and outputs a path file in a specific format. A path file can be a binary file or a text file which consists of the data for the robot to read and the data for the editor to read. 
+
+1. **Data for the robot to read** - The data for the robot to read is the data that the robot needs to follow the path. It usually includes all the coordinates, headings, and speeds of the points along the path. LemLib v0.4 format can only include one path for the robot to read. However, it is technically possible to include multiple paths.
+2. **Data for the editor to read** - The data in JSON format for the editor to read. This section should be ignored by the robot.
+
+PATH.JERRYIO supports multiple formats by default. Developers can create their own format for PATH.JERRYIO to output. PATH.JERRYIO provides an easy to use API for developers to create their own format in TypeScript. 
 
 ## Bent Rate and Speed Calculation
 
 A **Speed Keyframe** is a point in the speed graph defined by its x and y coordinates. The x coordinate is the position of the speed keyframe along the path. The y coordinate is the speed of the robot at that point. It is an orange circle in the speed graph.
 
 **Bent rate** is 2-dimensional curvature measured in rad/mm. It is a non-negative real number. Curvature represents how bent the curve is at any given point. If the curve is a straight line, curvature is 0 and bent rate is 0. The larger the curvature, the more tightly bent the curve is.
+
+> The definition of bent rate can be changed by the format. Please check the documentation for the format you are using.
 
 If the robot is going straight, it should be able to go at full speed. However, if the robot is making a turn, it has to slow down to make the turn. The tighter the turn, the slower the robot has to go. Bent rate is used to limit the target speed of the robot when the robot is making a turn.
 
@@ -63,9 +70,9 @@ The "Bent Rate Interruption" flag can be set to true for any speed keyframe. A k
 
 A keyframe with the "Bent Rate Interruption" flag set to true affects the speed calculation of the points between the keyframe and the next keyframe:
 
-- If the bent rate of the path at a point is within the bent rate applicable range, then the output speed at the point will be determined proportionally to curvature. (see Example 3)
-- If the curvature is greater than the max bent rate, then the minimum speed will be used.
-- If the curvature is less than the minimum bent rate, then the maximum speed will be used.
+- If the bent rate of the path at a point is within the bent rate applicable range, then the output speed at the point will be determined to bent rate. (see Example 3)
+- If the bent rate is greater than the max bent rate, then the minimum speed will be used.
+- If the bent rate is less than the minimum bent rate, then the maximum speed will be used.
 - If the speed determined by linear interpolation is less than the results from the above equation (but no less than the minimum speed), then that will be used for the output speed instead. (see Example 2)
 
 The formula can be simplified to:
