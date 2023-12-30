@@ -38,7 +38,7 @@ In other words, it is a program that takes a list of paths as input and outputs 
 1. **Data for the robot to read** - The data for the robot to read is the data that the robot needs to follow the path. It usually includes all the coordinates, headings, and speeds of the points along the path. LemLib v0.4 format can only include one path for the robot to read. However, it is technically possible to include multiple paths.
 2. **Data for the editor to read** - The data in JSON format for the editor to read. This section should be ignored by the robot.
 
-PATH.JERRYIO supports multiple formats by default. Developers can create their own format for PATH.JERRYIO to output. PATH.JERRYIO provides an easy to use API for developers to create their own format in TypeScript. 
+PATH.JERRYIO supports multiple formats by default. Developers can create their own format for PATH.JERRYIO to output. PATH.JERRYIO provides an easy-to-use API for developers to create their own format in TypeScript. 
 
 ## Bent Rate and Speed Calculation
 
@@ -60,7 +60,7 @@ If the robot is going straight, it should be able to go at full speed. However, 
 
 After a set of points along the path at a uniform distance is calculated, the speed of the robot at each point is calculated based on the speed keyframes and the bent rate applicable range.
 
-First, a speed keyframe with the maximum speed is added at the beginning during the calculation. This is also why if there is no speed keyframe in the speed graph, the maximum speed will be used as the target speed for all points.
+First, a speed keyframe with the maximum speed is added at the beginning of the calculation. This is also why if there is no speed keyframe in the speed graph, the maximum speed will be used as the target speed for all points.
 
 In Example 1, the maximum speed is 1 m/s while the minimum speed is 0.6 m/s. There are 2 speed keyframes in the speed graph.
 
