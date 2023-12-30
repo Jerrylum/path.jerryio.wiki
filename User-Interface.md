@@ -56,9 +56,13 @@ All input fields in the control accordion are [computable input fields](#computa
 
 ## Path Config Accordion
 
-The Path Config Accordion contains all the path configurations, including the minimum and maximum speed, the bent rate applicable range, and additional settings from the format you are using. To learn more about the speed and bent rate, please check out the [Concepts > Bent Rate and Speed Calculation](./Concepts.md#bent-rate-and-speed-calculation) section.
+The Path Config Accordion contains all the path configurations, including the minimum and maximum speed, the bent rate applicable range, and additional settings from the format you are using. To learn more about the speed and bent rate, please check out the [Concepts > Bent Rate and Speed Calculation](./Concepts#bent-rate-and-speed-calculation) section.
 
 ![Path Config Accordion](img/user-interface-path-config-accordion.png)
+
+## Menu
+
+![User Interface Menu](img/user-interface-menu.png)
 
 ## Computable Input Field
 
