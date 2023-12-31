@@ -62,7 +62,23 @@ The Path Config Accordion contains all the path configurations, including the mi
 
 ## Menu
 
+The menu provides access to all the features of the editor. It is divided into four sections: File, Edit, View, and Help.
+
 ![User Interface Menu](img/user-interface-menu.png)
+
+### Open
+
+**Open** opens an existing path file on your computer. After opening the path file, you can use **Save** next time to save the path to the same file.
+
+### Save / Save As
+
+**Save As** brings up a file explorer allowing you to choose the location and name of the path file to save to. Once the file is saved using **Save As**, you can use **Save** next time to save the path to the same file without bringing up the file explorer again.
+
+> :warning: **Save As** and **Save** are supported on Firefox. They are replaced by **Download As** and **Download**.
+
+### Download / Download As
+
+**Download As** downloads the path file to your computer and prompts you to choose the name of the file every time. **Download** downloads the path file and only prompts you to choose the name of the file the first time. **Download** is different from **Save** as it creates a new file every time.
 
 ## Computable Input Field
 
