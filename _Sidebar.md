@@ -8,8 +8,6 @@
 
 [Making a Path](Making-a-Path)
 
-[Downloading and Opening Path File](Downloading-and-Opening-Path-File)
-
 [Receiving Updates](Recieving-Updates)
 
 [Custom Field Images](Custom-Field-Images)
