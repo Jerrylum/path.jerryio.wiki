@@ -72,7 +72,7 @@ The menu provides access to all the features of the editor. It is divided into f
 
 ### Save / Save As
 
-**Save As** brings up a file explorer allowing you to choose the location and name of the path file to save to. Once the file is saved using **Save As**, you can use **Save** next time to save the path to the same file without bringing up the file explorer again.
+**Save As** brings up a file explorer, allowing you to choose the location and name of the path file to save to. Once the file is saved using **Save As**, you can use **Save** next time to save the path to the same file without bringing up the file explorer again.
 
 > :warning: **Save As** and **Save** are not supported on Firefox. They are replaced by **Download As** and **Download**.
 
@@ -82,18 +82,51 @@ The menu provides access to all the features of the editor. It is divided into f
 
 ## Path Tree Accordion
 
-The Path Tree Accordion is a hierarchical representation of the paths and controls in the editor.
+The Path Tree Accordion is a hierarchical representation of the paths and controls in the editor. The path tree can be used to select and edit paths and controls. A path file can contain multiple paths and all paths in the file are listed in the path tree.
 
 ![Path Tree Accordion](img/user-interface-path-tree.png)
 
-The path tree can be used to select and edit paths and controls. When a path is selected, the path will be highlighted in the path editor.
+- **Add New Path** - Adds a new path to the path file.
+- **Collapse All / Expand All** - Collapses or expands all the paths in the path tree.
+
+In the above example, Path 1 has three segments, and Path 2 has one segment.
+
+For Path 1, the first segment has two end controls and two controls. The second segment has two end controls. The third segment has two end controls and two controls. In total, there are eight items in Path 1. They are all listed in the path tree from starting point to destination, top to bottom.
 
 ![Hovering path in a path tree](img/user-interface-path-tree-hovering-path.png)
 
+When you hover to an item in the path tree, the following options will be displayed:
+
+- **Edit Path Name (Pencil)** - Edits the name of the path.
+- **Delete Path (Trash Can)** - Deletes the path.
+- **Lock Path (Lock)** - Locks the path. When a path is locked, all its end controls and controls are locked. Locked controls cannot be selected. This is useful when you want to prevent accidental changes to the path.
+- **Show Path (Eye)** - Shows or hides the path in the editor. When a path is hidden, it is not visible in the editor, but it is still visible in the path tree. This is useful when you want to hide a path temporarily.
+
 ![Hovering controls in a path tree](img/user-interface-path-tree-hovering-controls.png)
+
+Not all types of controls have the same options. For example, controls can not be deleted.
 
 ![Dragging controls in a path tree](img/user-interface-path-tree-dragging.png)
 
+Paths and end controls are draggable. You can drag them to reorder them in the path tree. When you drag a path, all its end controls and controls will be dragged together.
+
+After you drag an end control from one location to another location, the editor will automatically reevaluate the structure of the path and update the path accordingly. Only segments with two items or four items are valid. If the path is invalid, the editor will try to fix the path by removing control points.
+
+## Speed Graph
+
+![Speed Graph](img/user-interface-speed-graph.png)
+
+The Speed Graph is a graphical representation of the speed profile of the selected path. The speed graph can be used to edit the speed profile by adding speed keyframes on the graph. It is a dual-axis graph with the x-axis representing the position of the speed keyframe along the path and the y-axis representing the speed of the robot at that point.
+
+On the left side, the y-axis represents the speed of the robot in the units of length per second. On the right side, the y-axis represents the best rate of the robot in rad/mm.
+
+Each segment is separated by a vertical line.
+
+You can add a new speed keyframe by clicking on the speed graph. A **Speed Keyframe** is an orange circle in the speed graph. It is a grey circle when the "Bent Rate Interruption" flag is set to true. You can drag the speed keyframe to change its position and left-click to toggle the "Bent Rate Interruption" flag. To delete a speed keyframe, you can right-click on the speed keyframe.
+
+All waypoints along the path are displayed as colored dots in the speed graph. The color of the dot represents the speed of the robot at that point from red to green, where red is the minimum speed and green is the maximum speed. The longer the path, the more waypoints there are. You can scroll the speed graph to see more waypoints using mouse wheel or trackpad.
+
+A **Bent Rate Result** is a grey dot in the speed graph. The bent rate is used to limit the target speed of the robot when the robot is making a turn. To learn more about the speed and bent rate, please check out the [Concepts > Bent Rate and Speed Calculation](./Concepts#bent-rate-and-speed-calculation) section.
 
 ## Computable Input Field
 
@@ -128,6 +161,38 @@ The following units are supported:
 
 Furthermore, brackets are also supported. For example, `2 * (3+4)` is a valid input. The spacing between the numbers and the operators is optional. For example, `2*(3+4)` is also a valid input.
 
-A computable input field also supports up arrow and down arrow to increment or decrement the value by 1. The increment or decrement amount is based on the unit of length setting.
+A computable input field also supports using the `up` or `down` arrow keys to increase or decrease the value by 1. The increment or decrement amount is based on the unit of length setting.
 
 ## Asset Manager
+
+Assert Manager is a modal that allows you to manage all the assets used in the editor, such as field images. 
+
+![Asset Manager](img/user-interface-asset-manager.png)
+
+### Field Images
+
+PATH.JERRYIO has support for setting custom field backgrounds with custom sizes. This allows the software to be used with other fields from other robotics competitions, like FRC or FTC.
+
+To change the field image, click on the field layer drop-down list in the General Config Accordion and select the field you want to use. If you want to use your own field image, select the "custom" option.
+
+This will bring up the Asset Manager. Click on the "Create" button under the "Field Image" section to add a new field image.
+
+![Add New Field Image](img/user-interface-add-new-field-image.png)
+
+PATH.JERRYIO uses the real-world dimensions of your image in order to preserve the distance between points. As you switch between images, PATH.JERRYIO automatically adjusts the position of your points based on the dimensions of each image.
+
+- **Name** - The name of the field image. It can be changed after the field image is created.
+- **Height in Millimeters** - The height of the field image in millimeters in the real world. The width of the field image will be calculated automatically based on the aspect ratio of the image.
+- **Source** - The source of the field image. It can be a URL or a file on your computer. 
+  - If you are using a URL, enter the URL to the "Image URL" input field. You need to make sure the URL is accessible by the editor. If you want to share the path file with other people or open the path file on another computer, the URL must be accessible by other people or other computers.
+  - If you are using a file, upload the file to the "File Upload" input field. PATH.JERRYIO will store the file in your browser. If you want to share the path file with other people or open the path file on another computer, you need to upload the file again on the other computer.
+
+PATH.JERRYIO will remember if a path file was created on a custom field. If you save a path file using a custom field and open it on another computer, The following dialog will be displayed:
+
+![Request Download External Field Image](img/user-interface-request-download-external-field-image.png)
+
+For security reasons, PATH.JERRYIO will not automatically download the field image from the URL. You need to click on the "Yes" button to download the field image. If you don't want to download the field image, you can click on the "No" button to use the default field image.
+
+![Request Download Missing Field Image](img/user-interface-request-download-missing-field-image.png)
+
+If the path file used a custom field image and the field image is missing from the local storage, you need to upload and install the image file or click "No" to use the default field image. Although the path file doesn't contain the field image, it contains the signature of the field image to verify the integrity of the field image. You need to upload the field image with the same signature to install the field image.
