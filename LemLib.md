@@ -24,11 +24,11 @@ LemLib already has a good guide for this [here](https://lemlib.github.io/LemLib/
 
 ## Making a Path
 
-To get started, you need to [create a path](Making-a-Path). Make sure to adjust the [speed](Controlling-Speed) to your liking as well.
+To get started, you need to [create a path](Getting-Started#create-the-first-path). Make sure to adjust the [speed](Concepts#bent-rate-and-speed-calculation) to your liking as well.
 
 ## Downloading
 
-Once your path is created, you'll need to [download](Downloading-and-Uploading) it. Make sure that the format is set to LemLib, otherwise LemLib will not be able to read your path files. Also make sure that the correct path is selected because LemLib cannot read multiple paths from a single file. 
+Once your path is created, you'll need to [download](User-Interface#menu) it. Make sure that the format is set to LemLib, otherwise LemLib will not be able to read your path files. Also make sure that the correct path is selected because LemLib cannot read multiple paths from a single file. 
 
 [[/assets/lemlib-format.png]]
 
