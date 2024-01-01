@@ -8,8 +8,6 @@
 
 [User Interface](User-Interface)
 
-[Making a Path](Making-a-Path)
-
 [Receiving Updates](Recieving-Updates)
 
 [Library Integration: LemLib](LemLib)
