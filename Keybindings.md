@@ -1,21 +1,23 @@
 ## Paths
 
-| Shortcut              | Description           |
-| --------------------- | --------------------- |
-| Left click on field   | Create control point  |
-| Right click on point  | Delete control point  |
-| Left click on segment | Toggle mode           |
-| Shift + left click    | Select multiple       |
-| Drag                  | Snap to point         |
-| R                     | Toggle robot view     |
+| Shortcut                 | Description                    |
+| ------------------------ | ------------------------------ |
+| Left-click on the field  | Create a new cubic segment     |
+| Right-click on the field | Create a new linear segment    |
+| Right-click on a control | Delete the control point       |
+| Left-click on a segment  | Toggle cubic or linear segment |
+| Shift + Left-click       | Select multiple control points |
+| Drag                     | Move selected control point(s) |
+| R                        | Toggle robot visible           |
 
 ## Speed Graph
 
 | Shortcut                   | Description          |
 | -------------------------- | -------------------- |
-| Left click on speed canvas | Create keyframe      |
-| Right click on keyframe    | Delete keyframe      |
-| Left click on keyframe     | Toggle keyframe mode |
+| Left-click on speed canvas | Create keyframe      |
+| Right-click on a keyframe  | Delete keyframe      |
+| Left-click on a keyframe   | Toggle keyframe mode |
+| Drag a keyframe            | Move keyframe        |
 
 ## File
 
@@ -23,7 +25,7 @@
 | ---------------- | --------------------- |
 | Ctrl + P         | New file              |
 | Ctrl + S         | Save path file        |
-| Ctrl + shift + S | Save path file as     |
+| Ctrl + Shift + S | Save path file as     |
 | Ctrl + D         | Download path file    |
 | Ctrl + Shift + D | Download path file as |
 | Ctrl + O         | Load path file        |
