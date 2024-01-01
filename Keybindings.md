@@ -1,14 +1,15 @@
 ## Paths
 
-| Shortcut                 | Description                    |
-| ------------------------ | ------------------------------ |
-| Left-click on the field  | Create a new cubic segment     |
-| Right-click on the field | Create a new linear segment    |
-| Right-click on a control | Delete the control point       |
-| Left-click on a segment  | Toggle cubic or linear segment |
-| Shift + Left-click       | Select multiple control points |
-| Drag                     | Move selected control point(s) |
-| R                        | Toggle robot visible           |
+| Shortcut                 | Description                                |
+| ------------------------ | ------------------------------------------ |
+| Left-click on the field  | Create a new cubic segment                 |
+| Right-click on the field | Create a new linear segment                |
+| Right-click on a control | Delete the control point                   |
+| Left-click on a segment  | Toggle cubic or linear segment             |
+| Right-click on a segment | Insert a control point / Split the segment |
+| Shift + Left-click       | Select multiple control points             |
+| Drag                     | Move selected control point(s)             |
+| R                        | Toggle robot visible                       |
 
 ## Speed Graph
 
