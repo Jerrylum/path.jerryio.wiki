@@ -1,5 +1,7 @@
 # Getting Started
 
+Welcome to PATH.JERRYIO! This page will guide you through the basics of PATH.JERRYIO. If you are new to PATH.JERRYIO, this page is a great place to start.
+
 After you enter the editor, the first thing you can see is the field. It is the latest VRC field in the current season.
 
 ## Create the First Path
