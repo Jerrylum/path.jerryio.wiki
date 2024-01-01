@@ -80,6 +80,21 @@ The menu provides access to all the features of the editor. It is divided into f
 
 **Download As** downloads the path file to your computer and prompts you to choose the name of the file every time. **Download** downloads the path file and only prompts you to choose the name of the file the first time. **Download** is different from **Save** as it creates a new file every time.
 
+## Path Tree Accordion
+
+The Path Tree Accordion is a hierarchical representation of the paths and controls in the editor.
+
+![Path Tree Accordion](img/user-interface-path-tree.png)
+
+The path tree can be used to select and edit paths and controls. When a path is selected, the path will be highlighted in the path editor.
+
+![Hovering path in a path tree](img/user-interface-path-tree-hovering-path.png)
+
+![Hovering controls in a path tree](img/user-interface-path-tree-hovering-controls.png)
+
+![Dragging controls in a path tree](img/user-interface-path-tree-dragging.png)
+
+
 ## Computable Input Field
 
 A computable input field is an input field that supports basic math operations and units. It is commonly used in the editor for inputting the point density, robot size, coordinates, and more.
