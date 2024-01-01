@@ -195,4 +195,4 @@ For security reasons, PATH.JERRYIO will not automatically download the field ima
 
 ![Request Download Missing Field Image](img/user-interface-request-download-missing-field-image.png)
 
-If the path file used a custom field image and the field image is missing from the local storage, you need to upload and install the image file or click "No" to use the default field image. Although the path file doesn't contain the field image, it contains the signature of the field image to verify the integrity of the field image. You need to upload the field image with the same signature to install the field image.
+If the path file uses a custom field image and the field image is missing from the local storage, you need to upload and install the image file or click "No" to use the default field image. Although the path file doesn't contain the field image, it contains the field image's signature to verify its integrity. You need to upload the field image with the same signature to install the field image.
