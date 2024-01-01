@@ -106,7 +106,7 @@ When you hover to an item in the path tree, the following options will be displa
 
 Not all types of controls have the same options. For example, controls can not be deleted.
 
-![Dragging controls in a path tree](img/user-interface-path-tree-dragging.png)
+![Dragging an end control in a path tree](img/user-interface-path-tree-dragging.png)
 
 Paths and end controls are draggable. You can drag them to reorder them in the path tree. When you drag a path, all its end controls and controls will be dragged together.
 
