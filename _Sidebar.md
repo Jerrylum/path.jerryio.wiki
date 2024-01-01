@@ -2,6 +2,8 @@
 
 ## User Guide
 
+[Getting Started](Getting-Started)
+
 [Concepts](Concepts)
 
 [User Interface](User-Interface)
