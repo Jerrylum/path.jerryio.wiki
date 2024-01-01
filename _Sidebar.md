@@ -10,8 +10,6 @@
 
 [Receiving Updates](Recieving-Updates)
 
-[Custom Field Images](Custom-Field-Images)
-
 [Library Integration: LemLib](LemLib)
 
 [Keybindings Cheat Sheet](Keybindings)
