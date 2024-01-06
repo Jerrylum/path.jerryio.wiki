@@ -1,1 +1,1 @@
-Welcome to the PATH.JERRYIO wiki page. To get started, please select a page from the sidebar.
+Our tutorials and documentation are available at [https://docs.path.jerryio.com](https://docs.path.jerryio.com).
